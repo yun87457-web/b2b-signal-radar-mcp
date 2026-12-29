@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SignalRadar B2B Buying Signals | Live Domain Signal Docs</title>
+<meta name="description" content="Test live ATS hiring velocity, SaaS /pricing diffs, Google Ads, tech pixels, and SEC catalysts for any domain via Go REST API or MCP.">
+<link rel="canonical" href="https://yun87457-web.github.io/b2b-signal-radar-mcp/">
+<style>
+  :root { --bg: #F7F5F0; --card: #FFFFFF; --ink: #1A1D1B; --muted: #5C615E; --line: #CFCBC0; --accent: #1B4D3E; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; line-height: 1.55; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 40px 24px 64px; }
+  h1 { font-family: Georgia, serif; font-size: 34px; margin: 0 0 8px; }
+  .kicker { font-family: "SF Mono", Menlo, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--accent); padding: 20px; margin: 20px 0; }
+  pre { background: #161B18; color: #EFF3F0; padding: 14px; border-radius: 6px; overflow-x: auto; font-family: "SF Mono", Menlo, monospace; font-size: 13px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(27,77,62,0.3); }
+  .links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 20px; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">AdPulse Labs API #12</div>
+  <h1>SignalRadar B2B Buying Signals</h1>
+  <p>Score B2B buyer intent 0 to 100 in one browserless Go call combining Workday, Greenhouse, Ashby, and Lever hiring velocity, SaaS /pricing diffs, Google Ads, tech pixels, contacts, and SEC Form D/8-K filings.</p>
+  <div class="card">
+    <strong>REST Endpoints</strong>
+    <ul>
+      <li><code>GET /signals?domain=linear.app</code> (5-engine score + triggers + outreachHook)</li>
+      <li><code>GET /hiring-trends?domain=linear.app&amp;sinceDays=14</code> (R2 ATS time series)</li>
+      <li><code>GET /pricing-changes?domain=linear.app</code> (daily /pricing tier and PLG diffs)</li>
+      <li><code>POST /mcp</code> (read-only discovery: <code>initialize</code>, <code>tools/list</code>)</li>
+    </ul>
+  </div>
+  <pre>npx -y signalradar-b2b-signals-mcp</pre>
+  <div class="links">
+    <a href="https://apify.com/spiky_closet/b2b-buying-signals-radar">Apify Store ($1.00/1K, $0 start)</a>
+    <a href="https://glama.ai/mcp/connectors/io.github.yun87457-web/b2b-signal-radar-mcp">Glama Connector</a>
+    <a href="https://api.openagentgateway.shop/openapi/radar.openapi-3.0.3.json">OpenAPI 3.0.3</a>
+    <a href="https://yun87457-web.github.io/adpulse-mcp-servers/">All 13 APIs</a>
+  </div>
+</div>
+</body>
+</html>
